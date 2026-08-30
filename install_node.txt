@@ -1,0 +1,9 @@
+Trouvé Node.js [OpenJS.NodeJS] Version 26.4.0
+La licence d’utilisation de cette application vous est octroyée par son propriétaire.
+Microsoft n’est pas responsable des paquets tiers et n’accorde pas de licences à ceux-ci.
+Le code de hachage de l’installation a été vérifié avec succès
+Démarrage du package d’installation... Merci de patienter.
+Le programme d’installation demande à s’exécuter en tant qu’administrateur. Attendez-vous à une invite.
+L’installation a été annulée par l’utilisateur.
+Échec du programme d’installation avec le code de sortie : 1602
+Le journal du programme d’installation est disponible à l’adresse suivante : C:\Users\school\AppData\Local\Packages\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\LocalState\DiagOutputDir\OpenJS.NodeJS.26.4.0-26-07-03-11-22-38.log

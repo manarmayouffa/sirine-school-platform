@@ -1,0 +1,98 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model Teacher {
+  id      Int      @id @default(autoincrement())
+  name    String
+  subject String
+  status  String
+  courses Course[]
+}
+
+model Student {
+  id             Int             @id @default(autoincrement())
+  name           String
+  grade          String
+  progress       Int
+  parent         Parent?         @relation(fields: [parentId], references: [id])
+  parentId       Int?
+  payments       Payment[]
+  remarks        Remark[]
+  tasks          Task[]
+  progressPoints ProgressPoint[]
+}
+
+model Parent {
+  id      Int       @id @default(autoincrement())
+  name    String
+  email   String   @unique
+  students Student[]
+}
+
+model Assistant {
+  id   Int    @id @default(autoincrement())
+  name String
+  role String
+}
+
+model StaffMember {
+  id       Int    @id @default(autoincrement())
+  name     String
+  position String
+}
+
+model Attendance {
+  id      Int    @id @default(autoincrement())
+  date    String
+  present Int
+  absent  Int
+}
+
+model Payment {
+  id        String   @id
+  student   Student  @relation(fields: [studentId], references: [id])
+  studentId Int
+  amount    Int
+  status    String
+  method    String
+  createdAt DateTime @default(now())
+}
+
+model Course {
+  id       Int      @id @default(autoincrement())
+  title    String
+  type     String
+  teacher  Teacher? @relation(fields: [teacherId], references: [id])
+  teacherId Int?
+}
+
+model Remark {
+  id        Int     @id @default(autoincrement())
+  student   Student @relation(fields: [studentId], references: [id])
+  studentId Int
+  note      String
+  author    String
+}
+
+model Task {
+  id        Int     @id @default(autoincrement())
+  student   Student @relation(fields: [studentId], references: [id])
+  studentId Int
+  title     String
+  due       String
+  status    String
+}
+
+model ProgressPoint {
+  id        Int     @id @default(autoincrement())
+  month     String
+  value     Int
+  student   Student @relation(fields: [studentId], references: [id])
+  studentId Int
+}

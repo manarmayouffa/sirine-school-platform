@@ -1,0 +1,13 @@
+Trouvé Node.js [OpenJS.NodeJS]
+Début de la désinstallation du paquet...
+Désinstallé avec succès
+Trouvé Node.js [OpenJS.NodeJS] Version 26.4.0
+La licence d’utilisation de cette application vous est octroyée par son propriétaire.
+Microsoft n’est pas responsable des paquets tiers et n’accorde pas de licences à ceux-ci.
+Le code de hachage de l’installation a été vérifié avec succès
+Extraction des archives...
+Extraction de l’archive réussie
+Démarrage du package d’installation... Merci de patienter.
+Variable d’environnement de chemin modifiée ; redémarrez votre interpréteur de commandes pour utiliser la nouvelle valeur.
+Alias de ligne de commande ajouté : "node"
+Installé correctement
