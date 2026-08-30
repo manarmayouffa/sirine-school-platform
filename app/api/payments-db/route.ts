@@ -18,7 +18,7 @@ export async function GET() {
     },
   });
 
-  return NextResponse.json(payments.map((payment) => ({
+  return NextResponse.json(payments.map((payment: typeof payments[number]) => ({
     id: payment.id,
     student: payment.student?.name ?? 'Unknown',
     amount: payment.amount,

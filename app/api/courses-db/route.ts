@@ -16,7 +16,7 @@ export async function GET() {
     },
   });
 
-  return NextResponse.json(courses.map((course) => ({
+  return NextResponse.json(courses.map((course: typeof courses[number]) => ({
     id: course.id,
     title: course.title,
     type: course.type,

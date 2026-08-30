@@ -16,7 +16,7 @@ export async function GET() {
     },
   });
 
-  return NextResponse.json(remarks.map((remark) => ({
+  return NextResponse.json(remarks.map((remark: typeof remarks[number]) => ({
     id: remark.id,
     student: remark.student?.name ?? 'Unknown',
     note: remark.note,
