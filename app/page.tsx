@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { siteInfo } from '@/lib/data';
 
 export default function HomePage() {
@@ -30,8 +31,19 @@ export default function HomePage() {
           </div>
 
           <div className="rounded-[2rem] bg-white p-8 shadow-card">
-            <h2 className="text-2xl font-semibold text-slate-900">Sirine School</h2>
-            <p className="mt-4 text-slate-600">{siteInfo.description}</p>
+            <div className="flex justify-center mb-6">
+              <div className="relative w-24 h-24">
+                <Image
+                  src="/logo.svg"
+                  alt="Sirine School Logo"
+                  width={96}
+                  height={96}
+                  className="w-full h-full"
+                />
+              </div>
+            </div>
+            <h2 className="text-2xl font-semibold text-slate-900 text-center">Sirine School</h2>
+            <p className="mt-4 text-slate-600 text-center">{siteInfo.description}</p>
             <div className="mt-8 space-y-4">
               <div className="rounded-3xl bg-slate-50 p-6">
                 <h3 className="text-base font-semibold text-slate-900">Statut actuel</h3>

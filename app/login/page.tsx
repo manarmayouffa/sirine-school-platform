@@ -1,6 +1,7 @@
 'use client';
 
 import { FormEvent, useEffect, useState } from 'react';
+import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { useAuth } from '@/components/AuthProvider';
 
@@ -29,8 +30,19 @@ export default function LoginPage() {
     <main className="min-h-screen bg-soft py-16">
       <div className="container mx-auto px-4">
         <div className="mx-auto max-w-lg rounded-[2rem] bg-white p-10 shadow-card">
-          <h1 className="text-3xl font-semibold text-slate-900">Connexion</h1>
-          <p className="mt-3 text-slate-600">Connectez-vous comme administrateur, enseignant ou parent.</p>
+          <div className="flex justify-center mb-6">
+            <div className="relative w-20 h-20">
+              <Image
+                src="/logo.svg"
+                alt="Sirine School Logo"
+                width={80}
+                height={80}
+                className="w-full h-full"
+              />
+            </div>
+          </div>
+          <h1 className="text-3xl font-semibold text-slate-900 text-center">Connexion</h1>
+          <p className="mt-3 text-slate-600 text-center">Connectez-vous comme administrateur, enseignant ou parent.</p>
 
           <form onSubmit={handleSubmit} className="mt-8 space-y-5">
             <label className="block">

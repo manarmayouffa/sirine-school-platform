@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { useAuth } from '@/components/AuthProvider';
 
@@ -21,14 +22,23 @@ export default function NavBar() {
   };
 
   return (
-    <header className="bg-school text-white">
-      <div className="container flex flex-wrap items-center justify-between gap-4 py-5">
-        <div>
-          <Link href="/" className="text-xl font-semibold tracking-tight">
-            Sirine School
-          </Link>
-          <p className="text-sm text-sky-100">Plateforme de gestion scolaire</p>
-        </div>
+    <header className="bg-school text-white shadow-lg">
+      <div className="container flex flex-wrap items-center justify-between gap-4 py-4">
+        <Link href="/" className="flex items-center gap-3">
+          <div className="relative w-12 h-12">
+            <Image
+              src="/logo.svg"
+              alt="Sirine School Logo"
+              width={50}
+              height={50}
+              className="w-full h-full"
+            />
+          </div>
+          <div>
+            <h1 className="text-lg font-bold tracking-tight">Sirine School</h1>
+            <p className="text-xs text-sky-100">Plateforme de gestion</p>
+          </div>
+        </Link>
 
         <div className="flex flex-wrap items-center gap-3">
           <nav className="flex flex-wrap gap-3">
