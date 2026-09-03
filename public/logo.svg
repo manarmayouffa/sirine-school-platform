@@ -1,85 +1,106 @@
-<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-  <!-- Define gradients -->
+<svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="bgGradient" cx="50%" cy="50%">
-      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
-    </radialGradient>
-  </defs>
-  
-  <!-- Main circle background -->
-  <circle cx="100" cy="100" r="95" fill="url(#bgGradient)" stroke="#fbbf24" stroke-width="3"/>
-  
-  <!-- Inner gold circle border -->
-  <circle cx="100" cy="100" r="90" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
-  
-  <!-- Left laurel wreath -->
-  <g stroke="#1e3a5f" stroke-width="1.5" fill="none">
-    <path d="M 35 70 Q 28 85 32 100 Q 28 115 35 130"/>
-    <circle cx="32" cy="75" r="2.5" fill="#1e3a5f"/>
-    <circle cx="30" cy="90" r="2.5" fill="#1e3a5f"/>
-    <circle cx="32" cy="105" r="2.5" fill="#1e3a5f"/>
-    <circle cx="35" cy="120" r="2.5" fill="#1e3a5f"/>
-  </g>
-  
-  <!-- Right laurel wreath -->
-  <g stroke="#1e3a5f" stroke-width="1.5" fill="none">
-    <path d="M 165 70 Q 172 85 168 100 Q 172 115 165 130"/>
-    <circle cx="168" cy="75" r="2.5" fill="#1e3a5f"/>
-    <circle cx="170" cy="90" r="2.5" fill="#1e3a5f"/>
-    <circle cx="168" cy="105" r="2.5" fill="#1e3a5f"/>
-    <circle cx="165" cy="120" r="2.5" fill="#1e3a5f"/>
-  </g>
-  
-  <!-- Shield/Badge background -->
-  <defs>
-    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.3"/>
+    <filter id="dropshadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-opacity="0.3" flood-color="#000000"/>
     </filter>
   </defs>
   
-  <path d="M 70 60 L 130 60 L 130 105 Q 100 125 100 125 Q 100 125 70 105 Z" 
-        fill="#1e40af" stroke="#0f172a" stroke-width="1.5" filter="url(#shadow)"/>
+  <!-- Outer gold circle -->
+  <circle cx="120" cy="120" r="110" fill="none" stroke="#E0AC69" stroke-width="3"/>
+  <circle cx="120" cy="120" r="105" fill="none" stroke="#E0AC69" stroke-width="1" opacity="0.6"/>
   
-  <!-- Book icon in shield -->
+  <!-- Outer white circle -->
+  <circle cx="120" cy="120" r="115" fill="white" stroke="none"/>
+  
+  <!-- Inner gold circle -->
+  <circle cx="120" cy="120" r="108" fill="none" stroke="#E0AC69" stroke-width="2"/>
+  
+  <!-- Blue background circle -->
+  <circle cx="120" cy="120" r="100" fill="#1E5BA8" stroke="none"/>
+  
+  <!-- Left Laurel Wreath -->
+  <g fill="none" stroke="#1E5BA8" stroke-width="1.5" stroke-linecap="round">
+    <!-- Left wreath curve -->
+    <path d="M 50 80 Q 40 100 45 120 Q 40 140 50 160"/>
+    <!-- Laurel leaf details -->
+    <ellipse cx="48" cy="85" rx="3" ry="5" fill="#1E5BA8" transform="rotate(-30 48 85)"/>
+    <ellipse cx="42" cy="100" rx="3" ry="5" fill="#1E5BA8" transform="rotate(-20 42 100)"/>
+    <ellipse cx="42" cy="120" rx="3" ry="5" fill="#1E5BA8" transform="rotate(0 42 120)"/>
+    <ellipse cx="45" cy="140" rx="3" ry="5" fill="#1E5BA8" transform="rotate(20 45 140)"/>
+    <ellipse cx="52" cy="155" rx="3" ry="5" fill="#1E5BA8" transform="rotate(30 52 155)"/>
+  </g>
+  
+  <!-- Right Laurel Wreath -->
+  <g fill="none" stroke="#1E5BA8" stroke-width="1.5" stroke-linecap="round">
+    <!-- Right wreath curve -->
+    <path d="M 190 80 Q 200 100 195 120 Q 200 140 190 160"/>
+    <!-- Laurel leaf details -->
+    <ellipse cx="192" cy="85" rx="3" ry="5" fill="#1E5BA8" transform="rotate(30 192 85)"/>
+    <ellipse cx="198" cy="100" rx="3" ry="5" fill="#1E5BA8" transform="rotate(20 198 100)"/>
+    <ellipse cx="198" cy="120" rx="3" ry="5" fill="#1E5BA8" transform="rotate(0 198 120)"/>
+    <ellipse cx="195" cy="140" rx="3" ry="5" fill="#1E5BA8" transform="rotate(-20 195 140)"/>
+    <ellipse cx="188" cy="155" rx="3" ry="5" fill="#1E5BA8" transform="rotate(-30 188 155)"/>
+  </g>
+  
+  <!-- Shield/Badge -->
+  <path d="M 85 85 L 155 85 L 155 130 Q 120 155 120 155 Q 120 155 85 130 Z" 
+        fill="#1E5BA8" stroke="#0D3560" stroke-width="1" filter="url(#dropshadow)"/>
+  
+  <!-- Book Icon (White) -->
   <g>
-    <!-- Book pages -->
-    <rect x="80" y="75" width="20" height="30" fill="white" rx="1"/>
-    <rect x="100" y="75" width="20" height="30" fill="#f3f4f6" rx="1"/>
-    
-    <!-- Book spine -->
-    <line x1="100" y1="75" x2="100" y2="105" stroke="#1e40af" stroke-width="1"/>
-    
+    <!-- Left page -->
+    <rect x="92" y="98" width="14" height="22" fill="white" rx="1"/>
+    <!-- Right page -->
+    <rect x="110" y="98" width="14" height="22" fill="white" rx="1"/>
+    <!-- Spine -->
+    <line x1="106" y1="98" x2="106" y2="120" stroke="#1E5BA8" stroke-width="1.5"/>
     <!-- Text lines on book -->
-    <line x1="85" y1="82" x2="95" y2="82" stroke="#1e40af" stroke-width="0.8"/>
-    <line x1="85" y1="88" x2="95" y2="88" stroke="#1e40af" stroke-width="0.8"/>
-    <line x1="85" y1="94" x2="95" y2="94" stroke="#1e40af" stroke-width="0.8"/>
-    <line x1="105" y1="82" x2="115" y2="82" stroke="#9ca3af" stroke-width="0.8"/>
-    <line x1="105" y1="88" x2="115" y2="88" stroke="#9ca3af" stroke-width="0.8"/>
-    <line x1="105" y1="94" x2="115" y2="94" stroke="#9ca3af" stroke-width="0.8"/>
+    <line x1="96" y1="103" x2="102" y2="103" stroke="#1E5BA8" stroke-width="0.8"/>
+    <line x1="96" y1="108" x2="102" y2="108" stroke="#1E5BA8" stroke-width="0.8"/>
+    <line x1="96" y1="113" x2="102" y2="113" stroke="#1E5BA8" stroke-width="0.8"/>
+    <line x1="114" y1="103" x2="120" y2="103" stroke="#1E5BA8" stroke-width="0.8"/>
+    <line x1="114" y1="108" x2="120" y2="108" stroke="#1E5BA8" stroke-width="0.8"/>
+    <line x1="114" y1="113" x2="120" y2="113" stroke="#1E5BA8" stroke-width="0.8"/>
   </g>
   
-  <!-- Pen icon -->
+  <!-- Pen Icon (White) -->
   <g>
-    <line x1="105" y1="105" x2="115" y2="115" stroke="white" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="117" cy="117" r="2.5" fill="white"/>
+    <line x1="110" y1="125" x2="118" y2="133" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="120" cy="135" r="1.5" fill="white"/>
   </g>
   
-  <!-- Year circle at top -->
-  <circle cx="100" cy="45" r="10" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
-  <text x="100" y="49" font-size="12" font-weight="bold" text-anchor="middle" fill="#1e40af">2025</text>
+  <!-- Year Badge at top -->
+  <circle cx="120" cy="55" r="13" fill="#E0AC69" stroke="#D4A044" stroke-width="1.5"/>
+  <text x="120" y="62" font-size="14" font-weight="bold" font-family="Arial" text-anchor="middle" fill="#1E5BA8">2025</text>
   
-  <!-- Stars on sides -->
+  <!-- Stars -->
   <!-- Left star -->
-  <polygon points="55,125 57,131 64,131 58,136 60,142 55,137 50,142 52,136 46,131 53,131" 
-           fill="#fbbf24" stroke="#f59e0b" stroke-width="0.5"/>
+  <g fill="#E0AC69">
+    <polygon points="70,140 72,147 80,147 74,152 76,159 70,154 64,159 66,152 60,147 68,147"/>
+  </g>
   
   <!-- Right star -->
-  <polygon points="145,125 147,131 154,131 148,136 150,142 145,137 140,142 142,136 136,131 143,131" 
-           fill="#fbbf24" stroke="#f59e0b" stroke-width="0.5"/>
+  <g fill="#E0AC69">
+    <polygon points="170,140 172,147 180,147 174,152 176,159 170,154 164,159 166,152 160,147 168,147"/>
+  </g>
   
-  <!-- Tagline text at bottom (optional) -->
-  <text x="100" y="155" font-size="9" font-weight="600" text-anchor="middle" fill="#fbbf24" letter-spacing="0.5">
-    CREATIVE LEARNER
+  <!-- Text "SIRINE SCHOOL" curved at top -->
+  <defs>
+    <path id="topCurve" d="M 50,120 A 70,70 0 0,1 190,120" fill="none"/>
+  </defs>
+  <text font-size="13" font-weight="bold" font-family="Arial" fill="#1E5BA8" letter-spacing="1">
+    <textPath href="#topCurve" startOffset="50%" text-anchor="middle">
+      SIRINE SCHOOL - سيرين
+    </textPath>
+  </text>
+  
+  <!-- Text "BE A CREATIVE LEARNER" curved at bottom -->
+  <defs>
+    <path id="bottomCurve" d="M 190,120 A 70,70 0 0,1 50,120" fill="none"/>
+  </defs>
+  <text font-size="11" font-weight="600" font-family="Arial" fill="#E0AC69" letter-spacing="0.5">
+    <textPath href="#bottomCurve" startOffset="50%" text-anchor="middle">
+      BE A CREATIVE LEARNER
+    </textPath>
   </text>
 </svg>
