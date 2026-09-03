@@ -34,7 +34,7 @@ export default function HomePage() {
             <div className="flex justify-center mb-6">
               <div className="relative w-24 h-24">
                 <Image
-                  src="/logo.svg"
+                  src="/logo.png"
                   alt="Sirine School Logo"
                   width={96}
                   height={96}
