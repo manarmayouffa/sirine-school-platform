@@ -33,7 +33,7 @@ export default function LoginPage() {
           <div className="flex justify-center mb-6">
             <div className="relative w-20 h-20">
               <Image
-                src="/logo.png"
+                src="/logo.svg"
                 alt="Sirine School Logo"
                 width={80}
                 height={80}
